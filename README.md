@@ -23,10 +23,6 @@
 
 I'm a final-year student at **Banyuwangi State Polytechnic** with a strong interest in building scalable and intelligent systems. I'm currently exploring modern backend development and machine learning implementation.
 
-- 🌱 I’m currently learning **Golang (Go)** for Backend Dev & Python for  **Machine Learning**.
-- 👯 I’m looking to collaborate on **Mobile dev and Backend dev**.
-- 💬Learn with me about **Laravel, Flutter, or Python for Data Science**.
-
 
 ### 📊 GitHub Stats
 
