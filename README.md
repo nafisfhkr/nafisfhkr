@@ -1,10 +1,11 @@
 <div align="center">
-  <h1 align="center">Hi there, I'm M Nafis Fakhrudin 👋</h1>
-  <h3 align="center">Software Engineering Student| Tech Enthusiast</h3>
-  
-  <p align="center"> 
-    <img src="https://komarev.com/ghpvc/?username=nafisfhkr&style=flat-square&color=blue" alt="nafisfhkr" /> 
-  </p>
+  <h1>Hi, I'm M Nafis Fakhrudin 👋</h1>
+
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Final-year+Software+Engineering+Student;Data+Science+Intern;Building+reliable+and+data-driven+products"
+    alt="Professional headline"
+  />
+</div>
 
   <p align="center">
     <a href="mailto:nafisfakhru@gmail.com">
@@ -19,9 +20,19 @@
 
 ---
 
-### 👨‍💻 About Me
+## About Me
 
-I'm a final-year student at **Banyuwangi State Polytechnic** with a strong interest in building scalable and intelligent systems. I'm currently exploring modern backend development and machine learning implementation.
+I am a final-year Software Engineering student at Banyuwangi State Polytechnic
+and currently working as a Data Science Intern.
+
+I enjoy solving problems at the intersection of **Software Engineering** and
+**Data Science**,from building maintainable web applications to turning raw
+data into useful insights and machine learning solutions.
+
+- ***Previously experienced as a Software Engineering Intern*** 
+- **Currently learning and applying data analysis, statistics, and machine learning**
+- **Interested in backend systems, data products, and production-ready ML**
+- **Open to collaboration on software engineering and data projects**
 
 
 ### 📊 GitHub Stats
@@ -31,7 +42,3 @@ I'm a final-year student at **Banyuwangi State Polytechnic** with a strong inter
  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nafisfhkr&theme=github_dark" alt="nafis languages" />
 </p>
 ---
-
-<p align="center">
-  <i>"Data is the new oil, but the engine is the code that processes it."</i>
-</p>
