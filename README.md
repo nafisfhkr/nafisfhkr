@@ -1,3 +1,11 @@
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/nafisfhkr/nafisfhkr/main/Pixel%20Art%20Kick%20Training%20Loop.gif"
+    width="100%"
+    alt="Rock Lee and Guy - Pixel Art Training"
+  />
+</p>
+
 
 <div align="center">
   <h1>Hi, I'm M Nafis Fakhrudin 👋</h1>
